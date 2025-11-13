@@ -1,0 +1,64 @@
+/* Enhanced Mobile Responsiveness for all pages */
+@media (max-width: 820px) {
+    .menu {
+        background: linear-gradient(135deg, #0b132b, #0b132c, #0b132d);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+    
+    .menu a {
+        padding: 0.75rem 1rem;
+        text-align: center;
+    }
+    
+    .hamburger {
+        color: #ffffff;
+        font-size: 1.75rem;
+        cursor: pointer;
+    }
+    
+    .brand .name {
+        font-size: 0.9rem;
+    }
+    
+    .brand .logo img {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+@media (max-width: 900px) {
+    .header-title {
+        font-size: 1.75rem;
+    }
+    
+    .section {
+        padding: 2rem 0;
+    }
+    
+    .container {
+        padding: 0 1.25rem;
+    }
+    
+    .card {
+        padding: 1.25rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .header-title {
+        font-size: 1.5rem;
+    }
+    
+    .gallery {
+        grid-template-columns: 1fr;
+        gap: 0.75rem;
+    }
+    
+    .noticebar .marquee span {
+        font-size: 0.9rem;
+    }
+    
+    .footer {
+        padding: 1.5rem 0;
+    }
+}
