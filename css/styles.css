@@ -1,0 +1,408 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    text-align: center;
+    line-height: 1.6;
+}
+
+h1, h2 {
+    color: #2c4e90;
+}
+
+/* Header Styles */
+header {
+    background-color: #f9e79f;
+    color: #2c4e90;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.navbar h1 {
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.navbar nav ul {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.navbar nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: #2c4e90;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.navbar nav ul li a:hover {
+    background-color: #2c4e90;
+    color: white;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: #2c4e90;
+    margin: 3px 0;
+    transition: 0.3s;
+}
+
+/* Section Styles */
+section {
+    padding: 50px 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 1200px;
+}
+
+/* Home Section */
+section#home {
+    background-color: #ecf0f1;
+    border: 3px solid #34495e;
+}
+
+/* About Section */
+section#about {
+    background-color: #d5f5e3;
+    border: 3px solid #2ecc71;
+}
+
+/* Services Section */
+section#services {
+    background-color: #f9e79f;
+    border: 3px solid #f39c12;
+}
+
+section#services ul {
+    list-style: none;
+    padding: 0;
+}
+
+section#services ul li {
+    padding: 10px;
+    margin: 5px 0;
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 5px;
+}
+
+/* Children's Ministry Section */
+section#children {
+    background-color: #f8c8dc;
+    border: 3px solid #e74c3c;
+}
+
+section#children ul {
+    list-style: none;
+    padding: 0;
+}
+
+section#children ul li {
+    padding: 10px;
+    margin: 10px 0;
+    text-align: left;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Women's Ministry Section */
+.women-ministry {
+    background-color: #f7f3f1;
+    border: 3px solid #e0a0a0;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.women-ministry h2 {
+    color: #e84f56;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.women-ministry ul {
+    list-style-type: none;
+    padding-left: 0;
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.women-ministry ul li {
+    margin: 15px 0;
+    font-size: 1.1em;
+    padding: 10px;
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 5px;
+}
+
+.women-ministry ul li strong {
+    color: #e84f56;
+}
+
+.women-ministry p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #333;
+    margin: 15px 0;
+    text-align: justify;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Pemem Section (Men's Ministry) */
+.pemem-ministry {
+    background-color: #e3f2fd;
+    border: 3px solid #2196f3;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 20px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.pemem-ministry h2 {
+    color: #1976d2;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.pemem-ministry ul {
+    list-style-type: none;
+    padding-left: 0;
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.pemem-ministry ul li {
+    margin: 15px 0;
+    font-size: 1.1em;
+    padding: 10px;
+    background-color: rgba(255,255,255,0.5);
+    border-radius: 5px;
+}
+
+.pemem-ministry ul li strong {
+    color: #1976d2;
+}
+
+.pemem-ministry p {
+    font-size: 1.1em;
+    line-height: 1.8;
+    color: #333;
+    margin: 15px 0;
+    text-align: justify;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Contact Section */
+section#contact {
+    background-color: #d6eaf8;
+    border: 3px solid #3498db;
+}
+
+/* Contact Form Styles */
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 20px auto;
+    gap: 15px;
+}
+
+#contact-form input,
+#contact-form textarea {
+    padding: 12px;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+
+#contact-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact-form button {
+    background-color: #34495e;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#contact-form button:hover {
+    background-color: #2c3e50;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #34495e;
+    color: white;
+    margin-top: 50px;
+}
+
+/* Admin Link */
+.admin-link {
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    background-color: #2c4e90;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    z-index: 999;
+}
+
+.admin-link:hover {
+    background-color: #1a2f5a;
+    transform: scale(1.05);
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+    .navbar h1 {
+        font-size: 1.3rem;
+        padding: 0 10px;
+    }
+
+    .hamburger {
+        display: flex;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+
+    .navbar nav {
+        display: none;
+        width: 100%;
+    }
+
+    .navbar nav.active {
+        display: block;
+    }
+
+    .navbar nav ul {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+    }
+
+    .navbar nav ul li {
+        margin: 10px 0;
+        width: 100%;
+        text-align: center;
+    }
+
+    .navbar nav ul li a {
+        display: block;
+        padding: 12px;
+    }
+
+    section {
+        padding: 30px 15px;
+        margin: 10px;
+    }
+
+    .women-ministry,
+    .pemem-ministry {
+        padding: 20px 15px;
+    }
+
+    .women-ministry h2,
+    .pemem-ministry h2 {
+        font-size: 1.5em;
+    }
+
+    .women-ministry p,
+    .pemem-ministry p,
+    .women-ministry ul li,
+    .pemem-ministry ul li {
+        font-size: 1em;
+    }
+
+    #contact-form {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    footer {
+        position: relative;
+        padding: 15px 10px;
+        font-size: 0.9em;
+    }
+
+    .admin-link {
+        bottom: 20px;
+        right: 10px;
+        padding: 12px 16px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .navbar h1 {
+        font-size: 1.1rem;
+    }
+
+    section {
+        padding: 20px 10px;
+    }
+
+    h2 {
+        font-size: 1.3em;
+    }
+
+    .women-ministry h2,
+    .pemem-ministry h2 {
+        font-size: 1.3em;
+    }
+}
